@@ -1,12 +1,23 @@
-# Unity 游戏核心玩法代码
+# Unity 游戏源码与玩法算法 · Unity Gameplay Code
 
-按玩法查阅 281 款 Unity 游戏的核心 C# 代码。每款游戏有一个带中文注释的 C# 片段，其中 276 段来自原工程，5 段是独立编写的同类玩法示例。
+这里收录 281 款 Unity 游戏的 C# 核心玩法源码与算法示例，覆盖三消、塔防、颜色排序、跑酷等玩法。每个案例附有中文注释和对应的[开工铺](https://kaigongpu.com/)完整工程链接。
 
-在下方按分类找到感兴趣的游戏，点击游戏名阅读代码和说明。需要场景、资源及配套脚本时，点击对应的「完整工程」查看开工铺商品。
+Explore C# gameplay code and game mechanics for 281 Unity games, including match-3 puzzles, tower defense, color sorting, and runners.
+
+## 按玩法与算法找代码
+
+| 玩法或算法 | 案例 | 代码看点 |
+| --- | --- | --- |
+| 三消算法 · Match-3 | [Puzzle Match Workshop](Games/1208-puzzle-match-kit-study/README.md) | 试换相邻方块，检测新三连，无匹配时撤销交换。 |
+| 颜色排序与广度优先搜索 · Color Sorting, BFS | [Bead Bloom](Games/1018-bead-bloom/README.md) | 在拼豆棋盘上搜索相连的同色空格。 |
+| 塔防与敌人波次 · Tower Defense, Enemy Waves | [King Bird Defense](Games/1135-king-bird-defense-study/README.md) | 按等待时间和波内间隔刷怪，处理波次结束。 |
+| 射线检测与反弹 · Raycast Reflection | [Bankshot Bowling](Games/1016-bankshot-bowling/README.md) | 用碰撞点和表面法线计算保龄球反弹路径。 |
+| 方块消除 · Grid Line Clearing | [Block Blast](Games/1024-block-blast-study/README.md) | 同时清空满行和满列，交点只计一次。 |
+| 六边形网格路径 · Hex Grid Traversal | [Arrow Pop](Games/1011-arrow-pop/README.md) | 沿箭头逐格检查通路、障碍与变向道具。 |
 
 ## 阅读与使用
 
-原工程摘录标注了文件路径和行号，可对照完整工程查看调用关系。标为「原创示例」的代码使用标准 C#，可以独立阅读和编译。
+276 段摘录标有原工程文件路径和行号，可对照完整工程查看调用关系。5 段「原创示例」使用标准 C#，可独立编译。完整 Unity 工程的场景、资源和配套脚本可通过各案例的商品页获取。
 
 ## 游戏目录
 
