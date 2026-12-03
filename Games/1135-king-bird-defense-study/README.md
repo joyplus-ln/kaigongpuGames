@@ -11,6 +11,6 @@
 
 ## 完整 Unity 工程
 
-[在开工铺查看完整工程](https://kaigongpu.com/product/king-bird-defense-study)
+[在开工铺查看完整工程](https://kaigongpu.com/product/king-bird-defense-study?utm_source=github&utm_medium=referral&utm_campaign=unity_gameplay_catalog&utm_content=tower-defense)
 
 [返回游戏目录](../../README.md)

@@ -4,6 +4,12 @@
 
 Explore C# gameplay code and game mechanics for 281 Unity games, including match-3 puzzles, tower defense, color sorting, and runners.
 
+## 试玩三消交换与回退
+
+在网页棋盘上点击相邻两格，观察一次成功消除和一次失败回退。教程解释了判定规则，并配有可独立编译的 C# 示例。
+
+[在线试玩](https://joyplus-ln.github.io/kaigongpuGames/) · [阅读 Unity 三消教程](Games/1208-puzzle-match-kit-study/GUIDE.md) · [观看短录屏](https://joyplus-ln.github.io/kaigongpuGames/#walkthrough)
+
 ## 按玩法与算法找代码
 
 | 玩法或算法 | 案例 | 代码看点 |
@@ -30,7 +36,7 @@ Explore C# gameplay code and game mechanics for 281 Unity games, including match
 | [Arrow Pop 箭头蹦蹦消](Games/1011-arrow-pop/README.md) | 箭头消除、顺序解谜 | 沿六边形箭头方向逐格试走，返回可移出、强制停止或被挡及经过的路径。 | [开工铺](https://kaigongpu.com/product/arrow-pop) |
 | [Ball Craze: Sort Game · 颜色传送带分类](Games/1013-ball-craze-sort-study/README.md) | 颜色排序、传送带分拣、槽位管理 | 在托盘栏中寻找第一个还能接收指定颜色物件的托盘。 | [开工铺](https://kaigongpu.com/product/ball-craze-sort-study) |
 | [Skybundle Studio · 彩球排序消除](Games/1015-balloon-sort-study/README.md) | 颜色排序、槽位管理、分层棋盘 | 从各列队首筛选能接收指定颜色彩球的盒子。 | [开工铺](https://kaigongpu.com/product/balloon-sort-study) |
-| [Bead Bloom 豆豆开花](Games/1018-bead-bloom/README.md) | 颜色排序、拼豆拼图、像素填色 | 用广度优先搜索找出可以放回同色拼豆的连续空格。 | [开工铺](https://kaigongpu.com/product/bead-bloom) |
+| [Bead Bloom 豆豆开花](Games/1018-bead-bloom/README.md) | 颜色排序、拼豆拼图、像素填色 | 用广度优先搜索找出可以放回同色拼豆的连续空格。 | [开工铺](https://kaigongpu.com/product/bead-bloom?utm_source=github&utm_medium=referral&utm_campaign=unity_gameplay_catalog&utm_content=color-sorting) |
 | [Beadgrove Studio · 拼豆](Games/1019-beadgrove-study/README.md) | 颜色排序、拼豆拼图、槽位管理 | 把暂存槽里的拼豆按颜色重新归组，并恢复原来选中颜色的选区。 | [开工铺](https://kaigongpu.com/product/beadgrove-study) |
 | [Blast Bop 方块蹦蹦爆](Games/1021-blast-bop/README.md) | 方块消除、拖放拼板、无尽挑战 | 检查一个拖动中的方块形状能否放在指定棋盘位置。 | [开工铺](https://kaigongpu.com/product/blast-bop) |
 | [Shardgrid Studio · 色块消除](Games/1022-block-blaster-jam-study/README.md) | 颜色射击、分层棋盘、槽位管理 | 让指定队列的首个彩色炮台进入第一个可用发射槽。 | [开工铺](https://kaigongpu.com/product/block-blaster-jam-study) |
@@ -136,7 +142,7 @@ Explore C# gameplay code and game mechanics for 281 Unity games, including match
 | [Prism Parcel · 珠块输送与盒子解堵](Games/1202-prism-parcel-study/README.md) | 颜色排序、传送带分拣、槽位管理 | 查找已经进入槽位且颜色匹配的盒子，把轨道上的色块送进去。 | [开工铺](https://kaigongpu.com/product/prism-parcel-study) |
 | [Puck Cascade · 星轨弹盘](Games/1205-puck-cascade/README.md) | 数字合成、物理合成、弹盘发射 | 检测两个数字圆盘相撞时是否同值，符合条件时交给管理器结算合成。 | [开工铺](https://kaigongpu.com/product/puck-cascade) |
 | [Puzzleharbor Studio · 拼图](Games/1207-puzzleharbor-study/README.md) | 图片拼图、拼块组合 | 尝试将已组合的拼片整体平移，并把占位拼片搬回腾出的源格。 | [开工铺](https://kaigongpu.com/product/puzzleharbor-study) |
-| [Puzzle Match Workshop · 方块消除](Games/1208-puzzle-match-kit-study/README.md) | 成组消除、道具连锁、多目标关卡 | 试换相邻方块，消除新产生的横向或纵向三连，失败时撤销交换。（原创示例） | [开工铺](https://kaigongpu.com/product/puzzle-match-kit-study) |
+| [Puzzle Match Workshop · 方块消除](Games/1208-puzzle-match-kit-study/README.md) | 成组消除、道具连锁、多目标关卡 | 试换相邻方块，消除新产生的横向或纵向三连，失败时撤销交换。（原创示例） | [开工铺](https://kaigongpu.com/product/puzzle-match-kit-study?utm_source=github&utm_medium=referral&utm_campaign=unity_gameplay_catalog&utm_content=match3) |
 | [Rescue Hero](Games/1209-rescue-hero-study/README.md) | 拔针解谜、物理解谜、路径规划 | 检测正在抽动的针是否碰到另一根阻挡针，并在碰撞时停止抽针。 | [开工铺](https://kaigongpu.com/product/rescue-hero-study) |
 | [Ribbon Release · 彩带切割](Games/1210-ribbon-release/README.md) | 切割解谜、物理解谜、三维操作 | 按命中的彩带方向生成断开的彩带效果，把原彩带移出列表并安排通关检查。 | [开工铺](https://kaigongpu.com/product/ribbon-release) |
 | [Rivet Foundry · 铆钉工坊](Games/1213-rivet-foundry/README.md) | 螺丝解谜、物理解谜、顺序解谜 | 把选中的螺丝移到指定底板孔，并为它固定的每块板建立物理铰链。 | [开工铺](https://kaigongpu.com/product/rivet-foundry) |
@@ -304,7 +310,7 @@ Explore C# gameplay code and game mechanics for 281 Unity games, including match
 | [Dusk Bulwark](Games/1088-dusk-bulwark/README.md) | 防线生存、自动攻击、局内构筑 | 按接触到的防线或攻击物更新敌人的攻击与受伤状态。 | [开工铺](https://kaigongpu.com/product/dusk-bulwark) |
 | [Idle Counter Terrorists · 小队放置策略](Games/1124-idle-counter-terrorists-study/README.md) | 兵种部署、小队战术、自动战斗 | 为小队成员挑选武器射程内最近的单位，并监听目标死亡。 | [开工铺](https://kaigongpu.com/product/idle-counter-terrorists-study) |
 | [Idle Tower Defense · 放置塔防](Games/1127-idle-tower-defense-study/README.md) | 塔防、放置战斗、波次防守 | 处理炮塔受击，按战斗状态、护盾余量与生命值分流。 | [开工铺](https://kaigongpu.com/product/idle-tower-defense-study) |
-| [King Bird Defense · 路线塔防](Games/1135-king-bird-defense-study/README.md) | 塔防、波次防守、炮塔升级 | 按首发等待时间与波内间隔生成敌人，处理一波结束后的状态。 | [开工铺](https://kaigongpu.com/product/king-bird-defense-study) |
+| [King Bird Defense · 路线塔防](Games/1135-king-bird-defense-study/README.md) | 塔防、波次防守、炮塔升级 | 按首发等待时间与波内间隔生成敌人，处理一波结束后的状态。 | [开工铺](https://kaigongpu.com/product/king-bird-defense-study?utm_source=github&utm_medium=referral&utm_campaign=unity_gameplay_catalog&utm_content=tower-defense) |
 | [Meow Meld 合出喵王](Games/1158-meow-meld/README.md) | 二合、卡牌养成、队伍养成 | 遍历训练格，把资料 ID 相同的两张猫咪卡自动合并。 | [开工铺](https://kaigongpu.com/product/meow-meld) |
 | [Pirates Defense · 海盗放置塔防](Games/1197-pirates-defense-study/README.md) | 塔防、卡牌部署、多路防守 | 将拖拽结束的海盗卡部署到有效通路，并扣除本局金币。 | [开工铺](https://kaigongpu.com/product/pirates-defense-study) |
 | [Coilwatch Workshop · 蛇战塔防](Games/1230-snake-army-defense-study/README.md) | 塔防、兵种部署、波次防守 | 蛇形敌方单位的火箭炮塔按配置间隔轮流从左右炮口发射。 | [开工铺](https://kaigongpu.com/product/snake-army-defense-study) |

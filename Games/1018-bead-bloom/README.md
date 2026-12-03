@@ -11,6 +11,6 @@
 
 ## 完整 Unity 工程
 
-[在开工铺查看完整工程](https://kaigongpu.com/product/bead-bloom)
+[在开工铺查看完整工程](https://kaigongpu.com/product/bead-bloom?utm_source=github&utm_medium=referral&utm_campaign=unity_gameplay_catalog&utm_content=color-sorting)
 
 [返回游戏目录](../../README.md)
